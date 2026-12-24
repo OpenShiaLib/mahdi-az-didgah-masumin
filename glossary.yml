@@ -1,0 +1,345 @@
+version: 1
+scope: book
+languages: [en, fa, ar, fr, es, pt, ru, zh, hi, ur, ja, id]
+terms:
+  - source: صاحب الامر
+    kind: name
+    variants: ["صاحب‌الامر"]
+    note: "epithet of Imam al-Mahdi meaning Master of the Command"
+    render:
+      en: "Sahib al-Amr"
+      fa: "صاحب الامر"
+      ar: "صاحب الأمر"
+      fr: "Sahib al-Amr"
+      es: "Sahib al-Amr"
+      pt: "Sahib al-Amr"
+      ru: "Сахиб аль-Амр"
+      zh: "掌权者"
+      hi: "साहिबुल अम्र"
+      ur: "صاحب الامر"
+      ja: "サーヒブ・アル＝アムル"
+      id: "Shahibul Amr"
+
+  - source: مهدی موعود
+    kind: name
+    note: "the Promised Mahdi, central figure of this book"
+    render:
+      en: "the Promised Mahdi"
+      fa: "مهدی موعود"
+      ar: "المهدي الموعود"
+      fr: "le Mahdi promis"
+      es: "el Mahdi prometido"
+      pt: "o Mahdi prometido"
+      ru: "Обетованный Махди"
+      zh: "被应许的马赫迪"
+      hi: "महदी मौऊद"
+      ur: "مہدیِ موعود"
+      ja: "約束されたマフディー"
+      id: "Mahdi yang Dijanjikan"
+
+  - source: قائم
+    kind: name
+    note: "al-Qa'im, messianic title of the twelfth Imam"
+    render:
+      en: "al-Qa'im"
+      fa: "قائم"
+      ar: "القائم"
+      fr: "al-Qa'im"
+      es: "al-Qa'im"
+      pt: "al-Qa'im"
+      ru: "аль-Каим"
+      zh: "起义者"
+      hi: "क़ाइम"
+      ur: "قائم"
+      ja: "アル＝カーイム"
+      id: "al-Qa'im"
+
+  - source: کودتای سقیفه
+    kind: concept
+    note: "author's term for the Saqifa succession event, used in chapter 15"
+    render:
+      en: "coup of Saqifa"
+      fa: "کودتای سقیفه"
+      ar: "انقلاب السقيفة"
+      fr: "coup d'État de Saqifa"
+      es: "golpe de Saqifa"
+      pt: "golpe de Saqifa"
+      ru: "переворот в Сакифе"
+      zh: "赛吉法政变"
+      hi: "सक़ीफ़ा का तख़्तापलट"
+      ur: "کودتائے سقیفہ"
+      ja: "サキーファの政変"
+      id: "kudeta Saqifah"
+
+  - source: جابر جعفی
+    kind: name
+    note: "Jabir ibn Yazid al-Ju'fi, prominent companion and narrator of Imam al-Baqir"
+    render:
+      en: "Jabir al-Ju'fi"
+      fa: "جابر جعفی"
+      ar: "جابر الجعفي"
+      fr: "Jabir al-Ju'fi"
+      es: "Yabir al-Yufi"
+      pt: "Jabir al-Ju'fi"
+      ru: "Джабир аль-Джуфи"
+      zh: "贾比尔·朱菲"
+      hi: "जाबिर जोफ़ी"
+      ur: "جابر جعفی"
+      ja: "ジャービル・アル＝ジュウフィー"
+      id: "Jabir al-Ju'fi"
+
+  - source: احمد بن اسحاق
+    kind: name
+    note: "Ahmad ibn Ishaq al-Ash'ari al-Qummi, trusted companion of Imam al-Askari"
+    render:
+      en: "Ahmad ibn Ishaq"
+      fa: "احمد بن اسحاق"
+      ar: "أحمد بن إسحاق"
+      fr: "Ahmad ibn Ishaq"
+      es: "Ahmad ibn Ishaq"
+      pt: "Ahmad ibn Ishaq"
+      ru: "Ахмад ибн Исхак"
+      zh: "艾哈迈德·伊本·伊斯哈格"
+      hi: "अहमद बिन इसहाक़"
+      ur: "احمد بن اسحاق"
+      ja: "アフマド・イブン・イスハーク"
+      id: "Ahmad bin Ishaq"
+
+  - source: کمیت اسدی
+    kind: name
+    note: "al-Kumayt ibn Zayd al-Asadi, renowned poet of the Ahl al-Bayt"
+    render:
+      en: "Kumayt al-Asadi"
+      fa: "کمیت اسدی"
+      ar: "الكميت الأسدي"
+      fr: "Koumayt al-Assadi"
+      es: "Kumayt al-Asadi"
+      pt: "Kumayt al-Asadi"
+      ru: "Кумайт аль-Асади"
+      zh: "库迈特·阿萨迪"
+      hi: "कुमैत असदी"
+      ur: "کمیت اسدی"
+      ja: "クマイト・アル＝アサディー"
+      id: "Kumait al-Asadi"
+
+  - source: جفر
+    kind: concept
+    note: "esoteric book of knowledge inherited by the Imams"
+    render:
+      en: "al-Jafr"
+      fa: "جفر"
+      ar: "الجفر"
+      fr: "al-Jafr"
+      es: "al-Yafr"
+      pt: "al-Jafr"
+      ru: "аль-Джафр"
+      zh: "贾夫尔书"
+      hi: "जफ़्र"
+      ur: "جفر"
+      ja: "アル＝ジャフル"
+      id: "al-Jafr"
+
+  - source: موتور
+    kind: concept
+    note: "epithet meaning the one whose blood-debt has not yet been avenged"
+    render:
+      en: "unavenged one"
+      fa: "موتور"
+      ar: "موتور"
+      fr: "non vengé"
+      es: "no vengado"
+      pt: "não vingado"
+      ru: "неотмщённый"
+      zh: "待复血仇者"
+      hi: "मौतूर"
+      ur: "موتور"
+      ja: "未復讐者"
+      id: "yang belum terbalaskan"
+
+  - source: ألْبَيْعَةُ لِلَّهِ
+    kind: formula
+    note: "banner slogan of Imam al-Mahdi meaning allegiance belongs to God"
+    render:
+      en: "Allegiance belongs to God"
+      fa: "البیعة لله"
+      ar: "البيعة لله"
+      fr: "L'allégeance appartient à Dieu"
+      es: "La lealtad pertenece a Dios"
+      pt: "A fidelidade pertence a Deus"
+      ru: "Присяга принадлежит Богу"
+      zh: "效忠归于真主"
+      hi: "अल-बैअतु लिल्लाह"
+      ur: "البیعۃ للہ"
+      ja: "忠誠は神のもの"
+      id: "baiat hanya untuk Allah"
+
+  - source: هَلَكَ الْمُسْتَعْجِلُونَ
+    kind: formula
+    note: "recurring hadith warning meaning the hasty ones have perished"
+    render:
+      en: "the hasty ones have perished"
+      fa: "هلک المستعجلون"
+      ar: "هلك المستعجلون"
+      fr: "les impatients ont péri"
+      es: "los apresurados han perecido"
+      pt: "os apressados pereceram"
+      ru: "погибли торопящиеся"
+      zh: "急躁者已毁灭"
+      hi: "हलाक हुए जल्दबाज़ी करने वाले"
+      ur: "جلدبازی کرنے والے ہلاک ہو گئے"
+      ja: "性急な者たちは滅びた"
+      id: "binasalah orang-orang yang tergesa-gesa"
+
+  - source: قسطا و عدلا
+    kind: formula
+    note: "phrase from the Mahdi hadith meaning with equity and justice"
+    render:
+      en: "with equity and justice"
+      fa: "قسطا و عدلا"
+      ar: "قسطا وعدلا"
+      fr: "d'équité et de justice"
+      es: "de equidad y justicia"
+      pt: "de equidade e justiça"
+      ru: "справедливостью и правосудием"
+      zh: "公平与正义"
+      hi: "क़िस्त और अदल के साथ"
+      ur: "قسط و عدل سے"
+      ja: "公平と正義で"
+      id: "dengan keadilan dan kebenaran"
+
+  - source: اثباة الهداة
+    kind: title
+    variants: ["اثبات الهداة"]
+    note: "hadith compilation by Shaykh al-Hurr al-Amili"
+    render:
+      en: "Ithbat al-Hudat"
+      fa: "اثبات الهداة"
+      ar: "إثبات الهداة"
+      fr: "Ithbat al-Hudat"
+      es: "Ithbat al-Hudat"
+      pt: "Ithbat al-Hudat"
+      ru: "Исбат аль-худат"
+      zh: "确立引导者"
+      hi: "इसबातुल हुदात"
+      ur: "اثبات الہداۃ"
+      ja: "イスバート・アル＝フダート"
+      id: "Itsbat al-Hudat"
+
+  - source: اعلام الوری
+    kind: title
+    note: "biographical work on the Infallibles by Shaykh al-Tabarsi"
+    render:
+      en: "I'lam al-Wara"
+      fa: "اعلام الوری"
+      ar: "إعلام الورى"
+      fr: "I'lam al-Wara"
+      es: "I'lam al-Wara"
+      pt: "I'lam al-Wara"
+      ru: "Илам аль-вара"
+      zh: "告示世人"
+      hi: "एलामुल वरा"
+      ur: "اعلام الوریٰ"
+      ja: "イゥラーム・アル＝ワラー"
+      id: "I'lam al-Wara"
+
+  - source: کمال الدین
+    kind: title
+    note: "short title of Kamal al-Din wa Tamam al-Ni'ma by Shaykh al-Saduq"
+    render:
+      en: "Kamal al-Din"
+      fa: "کمال الدین"
+      ar: "كمال الدين"
+      fr: "Kamal al-Din"
+      es: "Kamal al-Din"
+      pt: "Kamal al-Din"
+      ru: "Камаль ад-дин"
+      zh: "信仰的完善"
+      hi: "कमालुद्दीन"
+      ur: "کمال الدین"
+      ja: "カマール・アッ＝ディーン"
+      id: "Kamal al-Din"
+
+  - source: عقد الدرر
+    kind: title
+    note: "hadith work on the Mahdi by Yusuf al-Maqdisi al-Shafi'i"
+    render:
+      en: "Iqd al-Durar"
+      fa: "عقد الدرر"
+      ar: "عقد الدرر"
+      fr: "Iqd al-Durar"
+      es: "Iqd al-Durar"
+      pt: "Iqd al-Durar"
+      ru: "Икд ад-дурар"
+      zh: "珍珠项链"
+      hi: "इक़्दुद दुरर"
+      ur: "عقد الدرر"
+      ja: "イクド・アッ＝ドゥラル"
+      id: "Iqd al-Durar"
+
+  - source: بشارة الاسلام
+    kind: title
+    note: "work on the signs of reappearance by Mustafa Al-e Kazemi"
+    render:
+      en: "Bisharat al-Islam"
+      fa: "بشارة الاسلام"
+      ar: "بشارة الإسلام"
+      fr: "Bisharat al-Islam"
+      es: "Bisharat al-Islam"
+      pt: "Bisharat al-Islam"
+      ru: "Бишарат аль-ислам"
+      zh: "伊斯兰的佳音"
+      hi: "बिशारतुल इस्लाम"
+      ur: "بشارۃ الاسلام"
+      ja: "ビシャーラト・アル＝イスラーム"
+      id: "Bisyarah al-Islam"
+
+  - source: غیبت نعمانی
+    kind: title
+    note: "Kitab al-Ghayba by Ibn Abi Zaynab al-Nu'mani"
+    render:
+      en: "Ghaybat al-Nu'mani"
+      fa: "غیبت نعمانی"
+      ar: "غيبة النعماني"
+      fr: "Ghaybat al-Nu'mani"
+      es: "Ghaybat al-Nu'mani"
+      pt: "Ghaybat al-Nu'mani"
+      ru: "Гайбат ан-Нумани"
+      zh: "努马尼隐遁书"
+      hi: "ग़ैबत-ए-नोमानी"
+      ur: "غیبتِ نعمانی"
+      ja: "ガイバト・アン＝ヌゥマーニー"
+      id: "Ghaibah an-Nu'mani"
+
+  - source: یوم الخلاص
+    kind: title
+    note: "modern Arabic book on Imam al-Mahdi by Kamil Sulayman"
+    render:
+      en: "Yawm al-Khalas"
+      fa: "یوم الخلاص"
+      ar: "يوم الخلاص"
+      fr: "Yawm al-Khalas"
+      es: "Yawm al-Khalas"
+      pt: "Yawm al-Khalas"
+      ru: "Яум аль-халас"
+      zh: "拯救之日"
+      hi: "यौमुल ख़लास"
+      ur: "یوم الخلاص"
+      ja: "ヤウム・アル＝ハラース"
+      id: "Yaum al-Khalash"
+
+  - source: کفایة الأثر
+    kind: title
+    note: "classical hadith work on the twelve Imams by al-Khazzaz al-Qummi"
+    render:
+      en: "Kifayat al-Athar"
+      fa: "کفایة الأثر"
+      ar: "كفاية الأثر"
+      fr: "Kifayat al-Athar"
+      es: "Kifayat al-Athar"
+      pt: "Kifayat al-Athar"
+      ru: "Кифаят аль-асар"
+      zh: "传述之足"
+      hi: "किफ़ायतुल असर"
+      ur: "کفایۃ الاثر"
+      ja: "キファーヤト・アル＝アサル"
+      id: "Kifayah al-Atsar"
