@@ -32,16 +32,44 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Paragraphs | 2,037 |
 | Footnote references | 19 |
 | Words | 39,876 |
-| Languages in this repository | `fa` |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/fa/book.json`, the single source of truth for every build.
+
+## Translations
+
+- `ar` (Arabic) — on branch `lang/ar`
+- `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
+
+Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
 ## Downloads
 
 Pre-built binaries are published to GitHub Releases ([`latest-exports`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest)):
 
-- **EPUB 3:** [`mahdi-az-didgah-masumin-fa.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fa.epub)
-- **Print PDF:** [`mahdi-az-didgah-masumin-fa.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fa.pdf)
+| Lang | EPUB 3 | Print PDF | Read online |
+|---|---|---|---|
+| `fa` (source) | [`mahdi-az-didgah-masumin-fa.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fa.epub) | [`mahdi-az-didgah-masumin-fa.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fa.pdf) | [fa](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/fa/) |
+| `en` | [`mahdi-az-didgah-masumin-en.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-en.epub) | [`mahdi-az-didgah-masumin-en.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-en.pdf) | [en](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/en/) |
+| `ar` | [`mahdi-az-didgah-masumin-ar.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ar.epub) | [`mahdi-az-didgah-masumin-ar.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ar.pdf) | [ar](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/ar/) |
+| `ur` | [`mahdi-az-didgah-masumin-ur.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ur.epub) | [`mahdi-az-didgah-masumin-ur.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ur.pdf) | [ur](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/ur/) |
+| `fr` | [`mahdi-az-didgah-masumin-fr.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fr.epub) | [`mahdi-az-didgah-masumin-fr.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-fr.pdf) | [fr](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/fr/) |
+| `es` | [`mahdi-az-didgah-masumin-es.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-es.epub) | [`mahdi-az-didgah-masumin-es.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-es.pdf) | [es](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/es/) |
+| `pt` | [`mahdi-az-didgah-masumin-pt.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-pt.epub) | [`mahdi-az-didgah-masumin-pt.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-pt.pdf) | [pt](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/pt/) |
+| `ru` | [`mahdi-az-didgah-masumin-ru.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ru.epub) | [`mahdi-az-didgah-masumin-ru.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ru.pdf) | [ru](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/ru/) |
+| `zh` | [`mahdi-az-didgah-masumin-zh.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-zh.epub) | [`mahdi-az-didgah-masumin-zh.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-zh.pdf) | [zh](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/zh/) |
+| `hi` | [`mahdi-az-didgah-masumin-hi.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-hi.epub) | [`mahdi-az-didgah-masumin-hi.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-hi.pdf) | [hi](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/hi/) |
+| `ja` | [`mahdi-az-didgah-masumin-ja.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ja.epub) | [`mahdi-az-didgah-masumin-ja.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-ja.pdf) | [ja](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/ja/) |
+| `id` | [`mahdi-az-didgah-masumin-id.epub`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-id.epub) | [`mahdi-az-didgah-masumin-id.pdf`](https://github.com/OpenShiaLib/mahdi-az-didgah-masumin/releases/latest/download/mahdi-az-didgah-masumin-id.pdf) | [id](https://OpenShiaLib.github.io/mahdi-az-didgah-masumin/id/) |
 
 ## Builds
 
